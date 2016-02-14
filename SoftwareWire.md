@@ -11,7 +11,7 @@ The current wave shapes for SoftwareWire compared to the Arduino Wire library:
 The wave shapes are for Wire.beginTransmission(1) and Wire.endTransmission() without a I2C slave connected.
 
 It shows a number of things:
-1. The duty cycle of the clock is less than 50%.
-1. The SDA is pulled low just before the SCL is made low in the Wire library (very fast chips could detect that as a start condition). In the SoftwareWire the SDA is pulled low **after** SCL is made low.
+* The duty cycle of the clock is less than 50%.
+* The SDA is pulled low just before the SCL is made low in the Wire library (very fast chips could detect that as a start condition). In the SoftwareWire the SDA is pulled low **after** SCL is made low.
 
 
