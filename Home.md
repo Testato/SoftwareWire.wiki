@@ -14,3 +14,5 @@ It shows a number of things:
 * The duty cycle of the clock is less than 50%.
 * The SDA is pulled low just before the SCL is made low in the Wire library (very fast chips could detect that as a start condition). In the SoftwareWire the SDA is pulled low **after** SCL is made low.
 * There is no distance between releasing the SDA and the rising edge of the last SCL pulse (the nineth pulse for the acknowledge). That should be added.
+
+A new function has been added to the official Wire library for some processors : setClockStretchLimit(). I think that function can be added to the SoftwareWire as well.
