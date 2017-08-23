@@ -1,4 +1,4 @@
-# Software I2C voltages/currents
+# Software I2C voltages and currents
 
 The hardware I2C controller inside the microcontroller or processor has specific hardware to meet the I2C requirements. For example a reduced slew rate, a filter, a maximum pull-down current of about 3mA, and so on.
 This will reduce voltage or current spikes on the I2C bus.
