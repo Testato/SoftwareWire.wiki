@@ -15,6 +15,6 @@ The software implementations are for master mode only. There are a few I2C softw
 | [XantoI2C](http://github.com/xantorohara/XantoI2C) | software | no | yes | Made from scratch, using straighforward Arduino functions. |
 | [SWire](http://github.com/RaemondBW/SWire) | software | yes | yes | based upon XantoI2C. |
 | todbot [SoftI2CMaster](http://github.com/todbot/SoftI2CMaster) | software | yes | yes | |
-| felis-fogg [SoftI2CMaster](http://github.com/felias-fogg/SoftI2CMaster) | software | no | ? | using assembly for timing. |
+| felis-fogg [SoftI2CMaster](http://github.com/felias-fogg/SoftI2CMaster) | software | yes (with the supplied SoftWire.h) | yes ? | using assembly for timing. |
 | felias-fogg [SlowSoftWire](http://github.com/felias-fogg/SlowSoftWire) | software | yes | yes | using very compatible standard Arduino functions. Using the Stream class, just like the Arduino Wire library. |
 | Seeed-Studio [Arduino Software I2C](http://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes | yes | |
