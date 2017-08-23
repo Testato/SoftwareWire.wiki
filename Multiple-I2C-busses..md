@@ -4,6 +4,10 @@ When a sensor has only one I2C address and a number of those sensors should be c
 
 It is often done by creating multiple objects, each with a different set of pins for SDA and SCL.
 
+## Parallel control of I2C sensors on multiple I2C busses.
+So far no one has implemented this.  
+When many sensors with many I2C busses are used, reading data from the sensors is slow. When all the sensors are the same, a software I2C library could read data from the multiple busses during a single I2C transaction to make it faster. This is such very specific use, that on one has implemented it yet.
+
 ## Multitasking and non-synchronous/mixed use of multiple busses
 As long as each I2C sensor or I2C slave is used one by one, there is often no problem. When they are used in a multitasking code or used non-sychronous/mixed mode (another bus is used, while the previous bus has not finished yet) it depends on the software library if that will work.
 
