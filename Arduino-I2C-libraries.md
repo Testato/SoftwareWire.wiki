@@ -3,21 +3,21 @@
 The number of software I2C libraries are still increasing.
 This pages gives an overview of many libraries for I2C for Arduino boards.
 
-The "Wire compatible" means that the functions are named the same as the functions of the Arduino Wire library, and it is a drop-in replacement for the Arduino Wire library.
+The "Arduino Wire compatible functions" means that the functions are named the same as the functions of the Arduino Wire library, and it is a drop-in replacement for the Arduino Wire library.
 
 The software implementations are for master mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.
 
-| Library | hardware/software | Wire compatible | Multiple I2C busses | notes |
+| Library | hardware/software | Arduino Wire compatible functions | Multiple I2C busses | notes |
 | --- | --- | --- | --- | --- |
 | [Arduino Wire](https://www.arduino.cc/en/Reference/Wire) | hardware | yes | If the hardware supports it | There are a number of different official Wire libraries for the different boards. |
 | [SoftwareWire](https://github.com/Testato/SoftwareWire) | software | yes | yes | Runs at 100kHz clock speed on a Arduino Uno. |
-| Steve Marple [SoftWire](https://github.com/stevemarple/SoftWire) | software | yes | yes | supports clock pulse stretching. |
+| Steve Marple [SoftWire](https://github.com/stevemarple/SoftWire) | software | yes | yes | Supports clock pulse stretching. |
 | [XantoI2C](https://github.com/xantorohara/XantoI2C) | software | no | yes | Made from scratch, using straighforward Arduino functions. |
-| [SWire](https://github.com/RaemondBW/SWire) | software | yes | yes | based upon XantoI2C. |
+| [SWire](https://github.com/RaemondBW/SWire) | software | yes | yes | Based upon XantoI2C. |
 | todbot [SoftI2CMaster](https://github.com/todbot/SoftI2CMaster) | software | yes | yes | |
 | felis-fogg [SoftI2CMaster](https://github.com/felias-fogg/SoftI2CMaster) | software | yes (with the supplied SoftWire.h) | yes ? | using assembly for timing. |
-| felias-fogg [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) | software | yes | yes | using very compatible standard Arduino functions. Using the Stream class, just like the Arduino Wire library. |
+| felias-fogg [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) | software | yes | yes | Using compatible standard Arduino functions. Using the Stream class, just like the Arduino Wire library. |
 | Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes | yes | |
 | DSSCircuits [I2C-Master-Library](https://github.com/DSSCircuits/I2C-Master-Library) | hardware | no | ? | |
-| Greiman [SoftI2cMaster][https://github.com/greiman/DigitalIO/tree/master/src] | software | no | ? | |
+| Greiman [SoftI2cMaster](https://github.com/greiman/DigitalIO/tree/master/src) | software | no | ? | |
 
