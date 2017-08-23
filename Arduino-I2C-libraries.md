@@ -3,7 +3,8 @@
 The number of software I2C libraries are still increasing.
 This pages gives an overview of many libraries for I2C for Arduino boards.
 
-The "Arduino Wire compatible functions" means that the functions are named the same as the functions of the Arduino Wire library, and it is a drop-in replacement for the Arduino Wire library.
+The "Arduino Wire compatible functions" means that the functions are named the same as the functions of the Arduino Wire library, and it is a drop-in replacement for the Arduino Wire library.  
+If the library is compatible, the [I2C Anything by Nick Gammon](http://www.gammon.com.au/i2c) can be used to read and write variables and data that are longer than a byte in a easy way.
 
 The software implementations are for master mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.
 
@@ -23,4 +24,8 @@ As far as I know, none of the software implementations supports a multi-master I
 | DSSCircuits [I2C-Master-Library](https://github.com/DSSCircuits/I2C-Master-Library) | hardware | no | ? | |
 | Greiman [SoftI2cMaster](https://github.com/greiman/DigitalIO/tree/master/src) | software | no | ? | |
 | [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software ? | no | ? | For the ESP8266, written in assembly language. |
+| [HardWire](https://github.com/thexeno/HardWire-Arduino-Library) | hardware | yes | ? | Like the Arduino Wire library, but with extras. |
+| [TinyWireM](https://github.com/adafruit/TinyWireM) | hardware | yes | no | For ATtiny microcontrollers. Master mode. |
+| [TinyWireS](https://github.com/rambo/TinyWire/tree/master/TinyWireS) | hardware | yes | no | For ATtiny microcontrollers. Slave mode. |
+| [USIWire](https://github.com/puuu/USIWire) | hardware | yes | no | For ATtiny microcontrollers. |
 
