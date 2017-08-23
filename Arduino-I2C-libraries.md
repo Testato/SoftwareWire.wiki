@@ -7,6 +7,8 @@ The "Arduino Wire compatible functions" means that the functions are named the s
 
 The software implementations are for master mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.
 
+As far as I know, none of the software implementations supports a multi-master I2C bus.
+
 | Library | hardware/software | Arduino Wire compatible functions | Multiple I2C busses | notes |
 | --- | --- | --- | --- | --- |
 | [Arduino Wire](https://www.arduino.cc/en/Reference/Wire) | hardware | yes | If the hardware supports it | There are a number of different official Wire libraries for the different boards. |
@@ -20,4 +22,5 @@ The software implementations are for master mode only. There are a few I2C softw
 | Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes | yes | |
 | DSSCircuits [I2C-Master-Library](https://github.com/DSSCircuits/I2C-Master-Library) | hardware | no | ? | |
 | Greiman [SoftI2cMaster](https://github.com/greiman/DigitalIO/tree/master/src) | software | no | ? | |
+| [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software ? | no | ? | For the ESP8266, written in assembly language. |
 
