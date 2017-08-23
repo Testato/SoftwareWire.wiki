@@ -29,4 +29,5 @@ As far as I know, none of the software implementations supports a multi-master I
 | [TinyWireM](https://github.com/adafruit/TinyWireM) | hardware | yes | no | For ATtiny microcontrollers. Master mode. |
 | [TinyWireS](https://github.com/rambo/TinyWire/tree/master/TinyWireS) | hardware | yes | no | For ATtiny microcontrollers. Slave mode. |
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes | no | For ATtiny microcontrollers. |
+| [SoftIIC](https://github.com/cirthix/SoftIIC) | software | no | yes | Software I2C for master and slave mode. The software slave mode works with some restrictions. |
 
