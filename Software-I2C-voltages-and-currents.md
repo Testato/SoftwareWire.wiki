@@ -1,7 +1,7 @@
 # Software I2C voltages and currents
 
 The hardware I2C controller inside the microcontroller or processor has specific hardware to meet the I2C requirements. For example a reduced slew rate, a filter, a maximum pull-down current of about 3mA, and so on.
-This will reduce voltage or current spikes on the I2C bus.
+This will reduce voltage spikes and current spikes on the I2C bus.
 
 With a software I2C library, the pull-down current could be up to 40mA for an Arduino Uno. That will create a current peak, resulting into electrical noise in the wires of the I2C bus.  
 
