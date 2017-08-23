@@ -14,3 +14,5 @@ With multiple I2C busses, it is possible to share a single SCL pin. Thus reducin
 
 When the SDA goes low, a beginning of a start condition is issued. However, when the SDA stays high and the SCL goes low, nothing happens. That means that the SCL can do anything, and as long as SDA stays high, the I2C devices (the sensors, the I2C slaves) do not react. It is therefor possible to use the same SCL pin for multiple I2C busses.
 
+It is even possible to use the SCL pin for something else, something not related to I2C.
+
