@@ -6,7 +6,8 @@ This pages gives an overview of many libraries for I2C for Arduino boards.
 The "Arduino Wire compatible functions" means that the functions are named the same as the functions of the Arduino Wire library, and it is a drop-in replacement for the Arduino Wire library.  
 If the library is compatible, the [I2C Anything by Nick Gammon](http://www.gammon.com.au/i2c) can be used to read and write variables and data that are longer than a byte in a easy way.
 
-The software implementations are for master mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.
+The software implementations are for master mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.  
+Beside master and slave, there is also a [I2C sniffer](https://community.atmel.com/projects/i2c-twi-sniffer) (not Arduino code), using the USI of an ATtiny.
 
 As far as I know, none of the software implementations supports a multi-master I2C bus.
 
