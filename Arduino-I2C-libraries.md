@@ -30,4 +30,5 @@ As far as I know, none of the software implementations supports a multi-master I
 | [TinyWireS](https://github.com/rambo/TinyWire/tree/master/TinyWireS) | hardware | yes | no | For ATtiny microcontrollers. Slave mode. |
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes | no | For ATtiny microcontrollers. |
 | [SoftIIC](https://github.com/cirthix/SoftIIC) | software | no | yes | Software I2C for master and slave mode. The software slave mode works with some restrictions. |
+| [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes | no | The official Wire compatible library of [esp8266.com](http://www.esp8266.com/) is a software implementation. |
 
