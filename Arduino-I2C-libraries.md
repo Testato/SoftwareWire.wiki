@@ -27,7 +27,7 @@ As far as I know, none of the software implementations supports a multi-master I
 | [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software ? | no | ? | For the ESP8266, written in assembly language. |
 | [HardWire](https://github.com/thexeno/HardWire-Arduino-Library) | hardware | yes | ? | Like the Arduino Wire library, but with extras. |
 | [TinyWireM](https://github.com/adafruit/TinyWireM) | hardware | yes | no | For ATtiny microcontrollers. Master mode. |
-| [TinyWireS](https://github.com/rambo/TinyWire/tree/master/TinyWireS) | hardware | yes (mostly) | no | For ATtiny microcontrollers. Slave mode. |
+| [TinyWireS](https://github.com/rambo/TinyWire/tree/master/TinyWireS) | hardware | yes ([note on request handler](https://github.com/rambo/TinyWire/issues/36#issuecomment-336650396)) | no | For ATtiny microcontrollers. Slave mode. |
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes | no | For ATtiny microcontrollers. |
 | [SoftIIC](https://github.com/cirthix/SoftIIC) | software | no | yes | Software I2C for master and slave mode. The software slave mode works with some restrictions. |
 | [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes | no | The official Wire compatible library of [esp8266.com](http://www.esp8266.com/) is a software implementation. |
