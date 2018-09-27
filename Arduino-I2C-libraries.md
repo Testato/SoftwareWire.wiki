@@ -32,3 +32,4 @@ As far as I know, none of the software implementations supports a multi-master I
 | [SoftIIC](https://github.com/cirthix/SoftIIC) | software | no | yes | Software I2C for master and slave mode. The software slave mode works with some restrictions. |
 | [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes | no | The official Wire compatible library of [esp8266.com](http://www.esp8266.com/) is a software implementation. |
 
+There is a I2C library by rinkydinkelectronics.com which is the only library that uses `shiftOut()` for the 8 databits, and after that it reads or writes the acknowledge bit. This is also the only library that sets the SDA signal as a output HIGH and LOW instead of relying on the pullup resistor. When the Slave should respond, the SDA signal is set as input, just before the rising clock of SCL to avoid a shortcut.
