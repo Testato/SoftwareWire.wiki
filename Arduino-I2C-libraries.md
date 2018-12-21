@@ -11,7 +11,7 @@ Beside master and slave, there is also a [I2C sniffer](https://community.atmel.c
 
 As far as I know, none of the software implementations supports a multi-master I2C bus.
 
-| Library | Hardware / Software | Arduino Wire compatible functions | Multiple I2C buses | Slave mode | notes |
+| Library | Hardware / Software | Arduino Wire compatible functions | Multiple I2C buses | Slave mode | Notes |
 | --- | --- | --- | --- | --- | ---- |
 | [Arduino Wire](https://www.arduino.cc/en/Reference/Wire) | hardware | yes | If the hardware supports it | no | There are a number of different official Wire libraries for the different boards. |
 | [SoftwareWire](https://github.com/Testato/SoftwareWire) | software | yes | yes | no | Runs at 100kHz clock speed on a Arduino Uno. |
