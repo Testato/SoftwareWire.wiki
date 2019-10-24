@@ -23,7 +23,6 @@ This pages gives an overview of many libraries for I2C for Arduino boards.
 | Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes | yes |  no | |
 | DSSCircuits [I2C-Master-Library](https://github.com/DSSCircuits/I2C-Master-Library) | hardware | no | ? | no | |
 | Greiman [SoftI2cMaster](https://github.com/greiman/DigitalIO/tree/master/src) | software | no | ? | no | |
-| [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software ? | no | ? | no | For the ESP8266, written in assembly language. |
 | [HardWire](https://github.com/thexeno/HardWire-Arduino-Library) | hardware | yes | ? | no | Like the Arduino Wire library, but with extras. |
 | [TinyWireM](https://github.com/adafruit/TinyWireM) | hardware | yes | no | no | For ATtiny microcontrollers. Master mode. |
 | [TinyWireS](https://github.com/rambo/TinyWire/tree/master/TinyWireS) | hardware | yes | yes ([note on request handler](https://github.com/rambo/TinyWire/issues/36#issuecomment-336650396)) | yes | For ATtiny microcontrollers. Slave mode. |
