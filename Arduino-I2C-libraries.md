@@ -3,12 +3,9 @@
 The number of software I2C libraries are still increasing.
 This pages gives an overview of many libraries for I2C for Arduino boards.
 
-* The "Arduino Wire compatible functions" means that the functions are named the same as the functions of the Arduino Wire library, and it is a drop-in replacement for the Arduino Wire library.  
-* If compatible with the library in use, the [I2C Anything by Nick Gammon](http://www.gammon.com.au/i2c) can be used to read and write variables and data that are longer than a byte in a easy way.
-* Software implementations
-  * Generally master-mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.  
-  * Beside master and slave, there is also a [I2C sniffer](https://community.atmel.com/projects/i2c-twi-sniffer) (not Arduino code), using the USI of an ATtiny.
-  * As far as I know, none of the software implementations support multi-master I2C buses.
+The "Arduino Wire compatible functions" means that the functions are named the same as the functions of the Arduino Wire library, and it is a drop-in replacement for the Arduino Wire library.
+
+The software I2C libraries are generally master-mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.
 
 | Library | Hardware / Software | Arduino Wire compatible functions | Multiple I2C buses | Slave mode | Notes |
 | --- | --- | --- | --- | --- | ---- |
@@ -32,5 +29,9 @@ This pages gives an overview of many libraries for I2C for Arduino boards.
 | [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes | no | no | The official Wire compatible library of [esp8266.com](http://www.esp8266.com/) is a software implementation. |
 | [BitBang_I2C](https://github.com/bitbank2/BitBang_I2C) | software | no | no | no | Larry Bank has also a Multi-BitBang version. |
 | [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software | no | no | no | Written in assembly for the ESP8266. Up to 1 MHz clock speed. |
-  
-There is a I2C library by rinkydinkelectronics.com which is the only library that uses `shiftOut()` for the 8 databits, and after that it reads or writes the acknowledge bit. This is also the only library that sets the SDA signal as a output HIGH and LOW instead of relying on the pullup resistor. When the Slave should respond, the SDA signal is set as input, just before the rising clock of SCL to avoid a shortcut.
+
+Notes:
+* There is a I2C library by rinkydinkelectronics.com which is the only library that uses `shiftOut()` for the 8 databits, and after that it reads or writes the acknowledge bit. This is also the only library that sets the SDA signal as a output HIGH and LOW instead of relying on the pullup resistor. When the Slave should respond, the SDA signal is set as input, just before the rising clock of SCL to avoid a shortcut.
+* The [I2C Anything by Nick Gammon](http://www.gammon.com.au/i2c) can be used to read and write variables and data that are longer than a byte in a easy way.
+* Beside master and slave, there are also [I2C sniffers](https://github.com/Testato/SoftwareWire/wiki/I2C-Sniffers).
+* As far as I know, none of the software implementations support multi-master I2C buses.
