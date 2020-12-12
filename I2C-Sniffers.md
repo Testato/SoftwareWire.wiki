@@ -18,6 +18,8 @@ The ATtiny uses a USI for serial and I2C communication. The USI is very flexible
 
 The [i2c-sniffer](https://github.com/teknoid/i2c-sniffer) by Teknoid uses a Arduino sketch for the Arduino Nano or Uno with interrupts to read the data.
 
+The [i2c-sniffer-v3.ino](https://forum.arduino.cc/index.php?topic=717974.msg4823738#msg4823738) from Mark Durham does not use interrupts, it reads the input pins at a high rate.
+
 When a Arduino board is a Slave, it is possible to add another Arduino board as a Slave which is invisible on the bus and read also the data. To make it invisible a diode and pullup resistor is used for the SDA and SCL pins. There is a [discussion at avrfreaks.net](https://www.avrfreaks.net/forum/i2c-non-intrusive-slave-monitoring-existing-address) about it.
 
 ## Emulating or man-in-the-middle
