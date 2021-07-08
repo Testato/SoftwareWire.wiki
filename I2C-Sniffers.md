@@ -3,6 +3,7 @@
 To analyze the I2C data on the bus, there are a number of options.
 
 ## Logic analyzers
+
 Oscilloscopes sometimes have logic analyzers builtin that can also decode the I2C protocol. \
 A USB logic analyzer is cheaper and the computer can be used to read the I2C protocol.
 The two cheapest options which work very well are:
@@ -12,7 +13,11 @@ The two cheapest options which work very well are:
 The quality of the hardware of the 10 dollar logic analyzer is not very good.
 The LHT00SU1 logic analyzer works very well and the analog channel is a bonus. Turn off the analog channel in PulseView to be able to use the digital inputs at high sample rates.
 
+The USB logic analyzers can capture a large amount of data and it is easy to look into the data to find the right spot.
+
 ## I2C Sniffers with ATmega, ATtiny and Arduino boards
+
+A Arduino board or a ATmega or ATtiny as a logic analyzer is not a serious tool. It is a gimmick, and it is hard to find the wanted data.
 
 The ATtiny uses a USI for serial and I2C communication. The USI is very flexible and can be set as I2C Sniffer: [I2C (TWI) Sniffer](https://community.atmel.com/projects/i2c-twi-sniffer) (not Arduino code).
 
@@ -29,3 +34,5 @@ In most cases that is not possible. The Arduino uses both hardware and software 
 
 In an existing device, it is unlikely that a Master supports the "clock pulse stretching".
 The man-in-the-middle approach uses also the "clock pulse stretching" and the data from an existing Slave might not be ready, because that has to be retrieved somehow.
+
+If the Master is a Arduino board, and it is know what kind of data is requested, then it is possible to emulate a EEPROM or sensor with an Arduino board.
