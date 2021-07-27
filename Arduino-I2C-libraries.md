@@ -24,8 +24,8 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | DSSCircuits [I2C-Master-Library](https://github.com/DSSCircuits/I2C-Master-Library) | hardware | no, `I2C` is top-level | ? | no | |
 | Greiman [SoftI2cMaster](https://github.com/greiman/DigitalIO/tree/master/src) | software | no, `SoftI2cMaster` and `FastI2cMaster` inherit from `I2cMasterBase` which is top-level | ? | no | |
 | [HardWire](https://github.com/thexeno/HardWire-Arduino-Library) | hardware | yes, `TwoWire` inherits from `Stream` | ? | no | Like the Arduino Wire library, but with extras. |
-| [BitBang_I2C](https://github.com/bitbank2/BitBang_I2C) | software | no, provides C functions not C++ classes | no | no | Supports ATmega, ATTiny, and Raspberry PI. Larry Bank has also a Multi-BitBang version. |
-| **ATTiny** | | | | | |
+| [BitBang_I2C](https://github.com/bitbank2/BitBang_I2C) | software | no, provides C functions not C++ classes | no | no | Supports ATmega, ATtiny, and Raspberry PI. Larry Bank has also a Multi-BitBang version. |
+| **ATtiny** | | | | | |
 | [TinyWireM](https://github.com/adafruit/TinyWireM) | hardware | no, `USI_TWI` is top-level | no | no | For ATtiny microcontrollers. Master mode. |
 | [TinyWireS](https://github.com/rambo/TinyWire) | hardware | yes, `USI_TWI_S` is top-level | yes ([note on request handler](https://github.com/rambo/TinyWire/issues/36#issuecomment-336650396)) | yes | For ATtiny microcontrollers. Slave mode. |
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes, `USIWire` is top-level | no | no | For ATtiny microcontrollers. |
