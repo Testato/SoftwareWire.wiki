@@ -27,7 +27,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [BitBang_I2C](https://github.com/bitbank2/BitBang_I2C) | software | no, provides C functions not C++ classes | no | no | Supports ATmega, ATTiny, and Raspberry PI. Larry Bank has also a Multi-BitBang version. |
 | **ATTiny** | | | | | |
 | [TinyWireM](https://github.com/adafruit/TinyWireM) | hardware | no, `USI_TWI` is top-level | no | no | For ATtiny microcontrollers. Master mode. |
-| [TinyWireS](https://github.com/rambo/TinyWire | hardware | yes, `USI_TWI_S` is top-level | yes ([note on request handler](https://github.com/rambo/TinyWire/issues/36#issuecomment-336650396)) | yes | For ATtiny microcontrollers. Slave mode. |
+| [TinyWireS](https://github.com/rambo/TinyWire) | hardware | yes, `USI_TWI_S` is top-level | yes ([note on request handler](https://github.com/rambo/TinyWire/issues/36#issuecomment-336650396)) | yes | For ATtiny microcontrollers. Slave mode. |
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes, `USIWire` is top-level | no | no | For ATtiny microcontrollers. |
 | [TinyI2C](https://github.com/technoblogy/tiny-i2c) | hardware | no, `TinyI2CMaster` is top-level | no | no | For ATtiny microcontrollers. |
 | [SoftIIC](https://github.com/cirthix/SoftIIC) | software | no, `SoftIIC` is top-level | yes | yes | Software I2C for master and slave mode. The software slave mode works with some restrictions. |
