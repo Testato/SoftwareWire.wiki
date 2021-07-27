@@ -24,6 +24,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | DSSCircuits [I2C-Master-Library](https://github.com/DSSCircuits/I2C-Master-Library) | hardware | no, `I2C` is top-level | ? | no | |
 | Greiman [SoftI2cMaster](https://github.com/greiman/DigitalIO/tree/master/src) | software | no, `SoftI2cMaster` and `FastI2cMaster` inherit from `I2cMasterBase` which is top-level | ? | no | |
 | [HardWire](https://github.com/thexeno/HardWire-Arduino-Library) | hardware | yes, `TwoWire` inherits from `Stream` | ? | no | Like the Arduino Wire library, but with extras. |
+|[jm_Wire](https://github.com/jmparatte/jm_Wire) | hardware | yes, `TwoWire` inherits from `Stream` | yes |  no | Copies most of the `<Wire.h>` library from AVR and adds time-out and concurrency tweaks. |
 | [SoftIIC](https://github.com/cirthix/SoftIIC) | software | no, `SoftIIC` is top-level | yes | yes | Software I2C for master and slave mode. The software slave mode works with some restrictions. |
 | [BitBang_I2C](https://github.com/bitbank2/BitBang_I2C) | software | no, provides C functions not C++ classes | no | no | Supports ATmega, ATtiny, and Raspberry PI. Larry Bank has also a Multi-BitBang version. |
 | **ATtiny** | | | | | |
