@@ -15,12 +15,12 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | Steve Marple [SoftWire](https://github.com/stevemarple/SoftWire) | software | yes, `SoftWire` inherits from `Stream` | yes | no | Supports clock pulse stretching. |
 | [XantoI2C](https://github.com/xantorohara/XantoI2C) | software | no, `XantoI2C` is top-level | yes | no | Made from scratch, using straighforward Arduino functions. Receive functionality incomplete, no ACK/NACK from master to slave |
 | [SWire](https://github.com/RaemondBW/SWire) | software | yes, `SoftWire` is top-level | yes | no | Based upon XantoI2C. |
-| todbot [SoftI2CMaster](https://github.com/todbot/SoftI2CMaster) | software | yes, `SoftWire` inherits from `Stream` | yes | no | |
 | felias-fogg [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) | software | yes, `SlowSoftWire` inherits from `Stream` | yes |  no | Using compatible standard Arduino functions. Using the Stream class, just like the Arduino Wire library. |
 | Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes, `SoftwareI2C` is top-level | yes |  no | Requires patching compiler errors on ESP32. |
 | **AVR** | | | | | |
 | [SoftwareWire](https://github.com/Testato/SoftwareWire) | software | yes, `SoftwareWire` is top-level | yes | no | Runs at 100kHz clock speed on a Arduino Uno. |
 | felis-fogg [SoftI2CMaster](https://github.com/felias-fogg/SoftI2CMaster) | software | yes, `SoftWire` inherits from `Stream` | yes ? |  no | using assembly for timing. |
+| todbot [SoftI2CMaster](https://github.com/todbot/SoftI2CMaster) | software | yes, `SoftWire` inherits from `Stream` | yes | no | |
 | DSSCircuits [I2C-Master-Library](https://github.com/DSSCircuits/I2C-Master-Library) | hardware | no, `I2C` is top-level | ? | no | |
 | Greiman [SoftI2cMaster](https://github.com/greiman/DigitalIO/tree/master/src) | software | no, `SoftI2cMaster` and `FastI2cMaster` inherit from `I2cMasterBase` which is top-level | ? | no | |
 | [HardWire](https://github.com/thexeno/HardWire-Arduino-Library) | hardware | yes, `TwoWire` inherits from `Stream` | ? | no | Like the Arduino Wire library, but with extras. |
