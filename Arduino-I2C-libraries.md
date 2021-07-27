@@ -28,7 +28,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [SoftIIC](https://github.com/cirthix/SoftIIC) | software | no, `SoftIIC` is top-level | yes | yes | Software I2C for master and slave mode. The software slave mode works with some restrictions. |
 | [BitBang_I2C](https://github.com/bitbank2/BitBang_I2C) | software | no, provides C functions not C++ classes | no | no | Supports ATmega, ATtiny, and Raspberry PI. Larry Bank has also a Multi-BitBang version. |
 | **ATtiny** | | | | | |
-| [SpenceKonde/Wire](https://github.com/SpenceKonde/ATTinyCore/tree/master/avr/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | no | no | Default `<Wire.h>` library in the [ATTinyCore](https://github.com/SpenceKonde/ATTinyCore) |
+| SpenceKonde [Wire](https://github.com/SpenceKonde/ATTinyCore/tree/master/avr/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | no | no | Default `<Wire.h>` library in the [ATTinyCore](https://github.com/SpenceKonde/ATTinyCore) |
 | [TinyWireM](https://github.com/adafruit/TinyWireM) | hardware | no, `USI_TWI` is top-level | no | no | For ATtiny microcontrollers. Master mode. |
 | [TinyWireS](https://github.com/rambo/TinyWire) | hardware | yes, `USI_TWI_S` is top-level | yes ([note on request handler](https://github.com/rambo/TinyWire/issues/36#issuecomment-336650396)) | yes | For ATtiny microcontrollers. Slave mode. |
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes, `USIWire` is top-level | no | no | For ATtiny microcontrollers. |
