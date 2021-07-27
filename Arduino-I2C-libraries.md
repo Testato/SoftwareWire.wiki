@@ -20,7 +20,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | **AVR** | | | | | |
 | [SoftwareWire](https://github.com/Testato/SoftwareWire) | software | yes, `SoftwareWire` is top-level | yes | no | Runs at 100kHz clock speed on a Arduino Uno. |
 | felis-fogg [SoftI2CMaster](https://github.com/felias-fogg/SoftI2CMaster) | software | yes, `SoftWire` inherits from `Stream` | yes ? |  no | using assembly for timing. |
-| todbot [SoftI2CMaster](https://github.com/todbot/SoftI2CMaster) | software | yes, `SoftWire` inherits from `Stream` | yes | no | |
+| todbot [SoftI2CMaster](https://github.com/todbot/SoftI2CMaster) | software | yes, `SoftI2CMaster` inherits from `TwoWire` | yes | no | |
 | DSSCircuits [I2C-Master-Library](https://github.com/DSSCircuits/I2C-Master-Library) | hardware | no, `I2C` is top-level | ? | no | |
 | Greiman [SoftI2cMaster](https://github.com/greiman/DigitalIO/tree/master/src) | software | no, `SoftI2cMaster` and `FastI2cMaster` inherit from `I2cMasterBase` which is top-level | ? | no | |
 | [HardWire](https://github.com/thexeno/HardWire-Arduino-Library) | hardware | yes, `TwoWire` inherits from `Stream` | ? | no | Like the Arduino Wire library, but with extras. |
