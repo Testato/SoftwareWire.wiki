@@ -3,7 +3,9 @@
 The number of software I2C libraries are still increasing.
 This pages gives an overview of many libraries for I2C for Arduino boards.
 
-The "Arduino Wire compatible functions" means that the functions are named the same as the functions of the Arduino Wire library, and it is a drop-in replacement for the Arduino Wire library.
+The original Wire library for AVR processors is described in https://www.arduino.cc/en/Reference/Wire. Different platforms using different microcontrollers will provide their own versions of the `<Wire.h>` library and are preinstalled when their "Arduino Core" is installed. These alternative Wire libraries are mostly compatible with API of the original AVR Wire library, but many of them will deviate slightly from the AVR version to implement additional functionality that is available only for the particular microcontroller.
+
+Most 3rd party I2C libraries will also try to follow the same API as the original AVR Wire library. However, many of them don't. In the table below, the "Arduino Wire compatible functions" column indicates whether the given library is mostly compatible with the original Arduino AVR Wire library. In this context, compatibility means source-code API level, instead of runtime level. The default Wire library for each platform will use a class named `TwoWire`. Some 3rd party I2C libraries will inherit from the `TwoWire` class, but it is also possible to provide API compatibility without subclassing `TwoWire`. In fact, since the design of the `TwoWire` class does not allow polymorphism (see https://github.com/Testato/SoftwareWire/issues/28), it is often better for the 3rd party class to avoid inheriting its implementation from `TwoWire` or even `Stream` (see https://github.com/Testato/SoftwareWire/pull/32).
 
 The software I2C libraries are generally master-mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.
 
