@@ -16,7 +16,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [XantoI2C](https://github.com/xantorohara/XantoI2C) | software | no, `XantoI2C` is top-level | yes | no | Made from scratch, using straighforward Arduino functions. Receive functionality incomplete, no ACK/NACK from master to slave |
 | [SWire](https://github.com/RaemondBW/SWire) | software | yes, `SoftWire` is top-level | yes | no | Based upon XantoI2C. Implements receive functionality. |
 | felias-fogg [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) | software | yes, `SlowSoftWire` inherits from `Stream` | yes |  no | Using compatible standard Arduino functions. Using the Stream class, just like the Arduino Wire library. |
-| Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes, `SoftwareI2C` is top-level | yes |  no | Requires fixing compiler errors on ESP32. No `delayMicroseconds()` between bit transitions. Breaks some devices on some fast 32-bit processors due to exceeding I2C clock maximum. |
+| Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes, `SoftwareI2C` is top-level | yes |  no | No `delayMicroseconds()` between bit transitions. Breaks some devices on some fast 32-bit processors due to exceeding I2C clock maximum. |
 | **AVR** | | | | | |
 | [SoftwareWire](https://github.com/Testato/SoftwareWire) | software | yes, `SoftwareWire` is top-level | yes | no | Runs at 100kHz clock speed on a Arduino Uno. |
 | felis-fogg [SoftI2CMaster](https://github.com/felias-fogg/SoftI2CMaster) | software | yes, `SoftWire` inherits from `Stream` | yes ? |  no | using assembly for timing. |
