@@ -42,7 +42,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes, `TwoWire` inherits from `Stream` | no | no | RX:128, TX:128 | Preinstall Wire library for ESP8266. |
 | [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software | no, provides C functions not C++ classes | no | no | RX:0, TX:0 | Written in assembly for the ESP8266. Up to 1 MHz clock speed. |
 | **ESP32** | | | | | | |
-| [Wire](https://github.com/espressif/arduino-esp32/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:128, TX:128 | Preinstalled Wire library for ESP32. |
+| [Wire](https://github.com/espressif/arduino-esp32/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | yes | no | RX:128, TX:128 | Preinstalled Wire library for ESP32. Predefines 2 instances: `Wire` and `Wire1`. |
 
 Notes:
 * There is a I2C library by rinkydinkelectronics.com which is the only library that uses `shiftOut()` for the 8 databits, and after that it reads or writes the acknowledge bit. This is also one of a very few libraries that sets the SDA signal as a output HIGH and LOW instead of relying on the pullup resistor. When the Slave should respond, the SDA signal is set as input, just before the rising clock of SCL to avoid a shortcut.
