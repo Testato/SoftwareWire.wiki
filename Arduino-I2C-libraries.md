@@ -9,8 +9,6 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 
 | Library | Hardware / Software | Arduino Wire compatible functions | Multiple I2C buses | Slave mode | RX/TX Buffer Sizes | Notes |
 | --- | --- | --- | --- | --- | ---- | ---- |
-| **Default** | | | | | |
-| [Arduino Wire](https://www.arduino.cc/en/Reference/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:32, TX:32 | There are a number of different official Wire libraries for the different boards. |
 | **General** | | | | | | |
 | Steve Marple [SoftWire](https://github.com/stevemarple/SoftWire) | software | yes, `SoftWire` inherits from `Stream` | yes | no | RX:user, TX:user | Supports clock pulse stretching. The RX and TX buffers are supplied by the user, so can be any length. |
 | [XantoI2C](https://github.com/xantorohara/XantoI2C) | software | no, `XantoI2C` is top-level | yes | no | RX:none, TX:none | Made from scratch, using straighforward Arduino functions. Receive functionality incomplete, no ACK/NACK from master to slave |
@@ -18,6 +16,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | felias-fogg [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) | software | yes, `SlowSoftWire` inherits from `Stream` | yes |  no | RX:32, TX:32 | Using compatible standard Arduino functions. Using the Stream class, just like the Arduino Wire library. |
 | Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes, `SoftwareI2C` is top-level | yes |  no | RX:0, TX:0 | No `delayMicroseconds()` between bit transitions. Breaks some devices on some fast 32-bit processors due to exceeding I2C clock maximum. Uses `digitalWrite()` to set SDA line actively to HIGH instead of relying on passive pullup resistors, which may cause problems on open-drain I2C lines. |
 | **AVR** | | | | | | |
+| [Arduino Wire](https://github.com/arduino/ArduinoCore-avr/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:32, TX:32 | This is the default preinstalled Wire library for AVR. |
 | [SoftwareWire](https://github.com/Testato/SoftwareWire) | software | yes, `SoftwareWire` is top-level | yes | no | RX:32, TX:0 | Runs at 100kHz clock speed on a Arduino Uno. |
 | felis-fogg [SoftI2CMaster](https://github.com/felias-fogg/SoftI2CMaster) | software | yes, `SoftWire` inherits from `Stream` | yes ? |  no | RX:32, TX:0 | using assembly for timing. |
 | todbot [SoftI2CMaster](https://github.com/todbot/SoftI2CMaster) | software | yes, `SoftI2CMaster` inherits from `TwoWire` | yes | no | RX:0, TX:0 | Inherits from `TwoWire` so `SoftI2CMaster` inherits the RX/TX buffers used in `TwoWire` but does not use them |
@@ -33,9 +32,13 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [TinyWireS](https://github.com/rambo/TinyWire) | hardware | yes, `USI_TWI_S` is top-level | yes ([note on request handler](https://github.com/rambo/TinyWire/issues/36#issuecomment-336650396)) | yes | RX:16, TX:16 | For ATtiny microcontrollers. Slave mode. |
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes, `USIWire` is top-level | no | no | RX:16, TX:16 | For ATtiny microcontrollers. |
 | [TinyI2C](https://github.com/technoblogy/tiny-i2c) | hardware | no, `TinyI2CMaster` is top-level | no | no | RX:0, TX:0 | For ATtiny microcontrollers. |
+| **STM32** | | | | | | |
+| [Wire](https://github.com/stm32duino/Arduino_Core_STM32/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:32, TX:32 | This is the default preinstalled Wire library for STM32duino. |
 | **ESP8266** | | | | | |
-| [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes, `TwoWire` inherits from `Stream` | no | no | RX:128, TX:128 | The official Wire compatible library of [esp8266.com](http://www.esp8266.com/) is a software implementation. |
+| [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes, `TwoWire` inherits from `Stream` | no | no | RX:128, TX:128 | This is the default preinstall Wire library for ESP8266. |
 | [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software | no, provides C functions not C++ classes | no | no | RX:0, TX:0 | Written in assembly for the ESP8266. Up to 1 MHz clock speed. |
+| **ESP32** | | | | | | |
+| [Wire](https://github.com/espressif/arduino-esp32/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:128, TX:128 | This is the default preinstalled Wire library for ESP32. |
 
 Notes:
 * There is a I2C library by rinkydinkelectronics.com which is the only library that uses `shiftOut()` for the 8 databits, and after that it reads or writes the acknowledge bit. This is also one of a very few libraries that sets the SDA signal as a output HIGH and LOW instead of relying on the pullup resistor. When the Slave should respond, the SDA signal is set as input, just before the rising clock of SCL to avoid a shortcut.
