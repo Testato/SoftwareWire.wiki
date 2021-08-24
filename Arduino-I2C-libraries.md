@@ -16,7 +16,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [XantoI2C](https://github.com/xantorohara/XantoI2C) | software | no, `XantoI2C` is top-level | yes | no | RX:none, TX:none | Made from scratch, using straighforward Arduino functions. Receive functionality incomplete, no ACK/NACK from master to slave |
 | [SWire](https://github.com/RaemondBW/SWire) | software | yes, `SoftWire` is top-level | yes | no | RX:32, TX:32 | Based upon XantoI2C. Implements receive functionality. |
 | felias-fogg [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) | software | yes, `SlowSoftWire` inherits from `Stream` | yes |  no | RX:32, TX:32 | Using compatible standard Arduino functions. Using the Stream class, just like the Arduino Wire library. |
-| Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes, `SoftwareI2C` is top-level | yes |  no | RX:0, TX:0 | No `delayMicroseconds()` between bit transitions. Breaks some devices on some fast 32-bit processors due to exceeding I2C clock maximum. |
+| Seeed-Studio [Arduino Software I2C](https://github.com/Seeed-Studio/Arduino_Software_I2C/) | software | yes, `SoftwareI2C` is top-level | yes |  no | RX:0, TX:0 | No `delayMicroseconds()` between bit transitions. Breaks some devices on some fast 32-bit processors due to exceeding I2C clock maximum. Uses `digitalWrite()` to set SDA line actively to HIGH instead of relying on passive pullup resistors, which may cause problems on open-drain I2C lines. |
 | **AVR** | | | | | | |
 | [SoftwareWire](https://github.com/Testato/SoftwareWire) | software | yes, `SoftwareWire` is top-level | yes | no | RX:32, TX:0 | Runs at 100kHz clock speed on a Arduino Uno. |
 | felis-fogg [SoftI2CMaster](https://github.com/felias-fogg/SoftI2CMaster) | software | yes, `SoftWire` inherits from `Stream` | yes ? |  no | RX:32, TX:0 | using assembly for timing. |
@@ -38,7 +38,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software | no, provides C functions not C++ classes | no | no | RX:0, TX:0 | Written in assembly for the ESP8266. Up to 1 MHz clock speed. |
 
 Notes:
-* There is a I2C library by rinkydinkelectronics.com which is the only library that uses `shiftOut()` for the 8 databits, and after that it reads or writes the acknowledge bit. This is also the only library that sets the SDA signal as a output HIGH and LOW instead of relying on the pullup resistor. When the Slave should respond, the SDA signal is set as input, just before the rising clock of SCL to avoid a shortcut.
+* There is a I2C library by rinkydinkelectronics.com which is the only library that uses `shiftOut()` for the 8 databits, and after that it reads or writes the acknowledge bit. This is also one of a very few libraries that sets the SDA signal as a output HIGH and LOW instead of relying on the pullup resistor. When the Slave should respond, the SDA signal is set as input, just before the rising clock of SCL to avoid a shortcut.
 * The [I2C Anything by Nick Gammon](http://www.gammon.com.au/i2c) can be used to read and write variables and data that are longer than a byte in a easy way.
 * Beside master and slave, there are also [I2C sniffers](https://github.com/Testato/SoftwareWire/wiki/I2C-Sniffers).
 * As far as I know, none of the software implementations support multi-master I2C buses.
