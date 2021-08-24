@@ -8,9 +8,9 @@ The "Arduino Wire compatible functions" means that the functions are named the s
 The software I2C libraries are generally master-mode only. There are a few I2C software slave implementations, but they do not follow the I2C requirements and are only for one type of processor.
 
 | Library | Hardware / Software | Arduino Wire compatible functions | Multiple I2C buses | Slave mode | RX/TX Buffer Sizes | Notes |
-| --- | --- | --- | --- | --- | ---- |
+| --- | --- | --- | --- | --- | ---- | ---- |
 | **Default** | | | | | |
-| [Arduino Wire](https://www.arduino.cc/en/Reference/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | RX:32, TX:32 | If the hardware supports it | no | There are a number of different official Wire libraries for the different boards. |
+| [Arduino Wire](https://www.arduino.cc/en/Reference/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:32, TX:32 | There are a number of different official Wire libraries for the different boards. |
 | **General** | | | | | | |
 | Steve Marple [SoftWire](https://github.com/stevemarple/SoftWire) | software | yes, `SoftWire` inherits from `Stream` | yes | no | RX:user, TX:user | Supports clock pulse stretching. |
 | [XantoI2C](https://github.com/xantorohara/XantoI2C) | software | no, `XantoI2C` is top-level | yes | no | RX:none, TX:none | Made from scratch, using straighforward Arduino functions. Receive functionality incomplete, no ACK/NACK from master to slave |
@@ -34,7 +34,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes, `USIWire` is top-level | no | no | RX:16, TX:16 | For ATtiny microcontrollers. |
 | [TinyI2C](https://github.com/technoblogy/tiny-i2c) | hardware | no, `TinyI2CMaster` is top-level | no | no | RX:0, TX:0 | For ATtiny microcontrollers. |
 | **ESP8266** | | | | | |
-| [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes, `TwoWire` inherits from `Stream` | no | no | RX:128, TX: 128 | The official Wire compatible library of [esp8266.com](http://www.esp8266.com/) is a software implementation. |
+| [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes, `TwoWire` inherits from `Stream` | no | no | RX:128, TX:128 | The official Wire compatible library of [esp8266.com](http://www.esp8266.com/) is a software implementation. |
 | [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software | no, provides C functions not C++ classes | no | no | RX:0, TX:0 | Written in assembly for the ESP8266. Up to 1 MHz clock speed. |
 
 Notes:
