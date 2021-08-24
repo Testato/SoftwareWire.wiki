@@ -12,7 +12,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | **Default** | | | | | |
 | [Arduino Wire](https://www.arduino.cc/en/Reference/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:32, TX:32 | There are a number of different official Wire libraries for the different boards. |
 | **General** | | | | | | |
-| Steve Marple [SoftWire](https://github.com/stevemarple/SoftWire) | software | yes, `SoftWire` inherits from `Stream` | yes | no | RX:user, TX:user | Supports clock pulse stretching. |
+| Steve Marple [SoftWire](https://github.com/stevemarple/SoftWire) | software | yes, `SoftWire` inherits from `Stream` | yes | no | RX:user, TX:user | Supports clock pulse stretching. The RX and TX buffers are supplied by the user, so can be any length. |
 | [XantoI2C](https://github.com/xantorohara/XantoI2C) | software | no, `XantoI2C` is top-level | yes | no | RX:none, TX:none | Made from scratch, using straighforward Arduino functions. Receive functionality incomplete, no ACK/NACK from master to slave |
 | [SWire](https://github.com/RaemondBW/SWire) | software | yes, `SoftWire` is top-level | yes | no | RX:32, TX:32 | Based upon XantoI2C. Implements receive functionality. |
 | felias-fogg [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) | software | yes, `SlowSoftWire` inherits from `Stream` | yes |  no | RX:32, TX:32 | Using compatible standard Arduino functions. Using the Stream class, just like the Arduino Wire library. |
