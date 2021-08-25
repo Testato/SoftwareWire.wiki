@@ -36,11 +36,11 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 | [USIWire](https://github.com/puuu/USIWire) | hardware | yes, `USIWire` is top-level | no | no | RX:16, TX:16 | For ATtiny microcontrollers. |
 | [TinyI2C](https://github.com/technoblogy/tiny-i2c) | hardware | no, `TinyI2CMaster` is top-level | no | no | RX:0, TX:0 | For ATtiny microcontrollers. |
 | **Arduino SAMD** | | | | | | |
-| [Wire](https://github.com/arduino/ArduinoCore-samd/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:256, TX:256 | Default preinstalled Wire library for Arduino's SAMD21 boards. |
+| [Wire](https://github.com/arduino/ArduinoCore-samd/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | yes | no | RX:256, TX:256 | Default preinstalled Wire library for Arduino's SAMD21 boards. |
 | **SparkFun SAMD** | | | | | | |
-| [Wire](https://github.com/sparkfun/Arduino_Boards/tree/main/sparkfun/samd/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:256, TX:256 | Default preinstalled Wire library for SparkFun's SAMD21 boards. |
+| [Wire](https://github.com/sparkfun/Arduino_Boards/tree/main/sparkfun/samd/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | yes | no | RX:256, TX:256 | Default preinstalled Wire library for SparkFun's SAMD21 boards. |
 | **STM32** | | | | | | |
-| [Wire](https://github.com/stm32duino/Arduino_Core_STM32/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | If the hardware supports it | no | RX:32, TX:32 | Preinstalled Wire library for STM32duino. |
+| [Wire](https://github.com/stm32duino/Arduino_Core_STM32/tree/master/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | yes | no | RX:32, TX:32 | Preinstalled Wire library for STM32duino. |
 | **ESP8266** | | | | | |
 | [ESP8266 Wire](https://github.com/esp8266/Arduino/tree/master/libraries/Wire) | software | yes, `TwoWire` inherits from `Stream` | no | no | RX:128, TX:128 | Preinstall Wire library for ESP8266. |
 | [brzo_i2c](https://github.com/pasko-zh/brzo_i2c) | software | no, provides C functions not C++ classes | no | no | RX:0, TX:0 | Written in assembly for the ESP8266. Up to 1 MHz clock speed. |
