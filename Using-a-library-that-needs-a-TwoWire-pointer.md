@@ -37,5 +37,5 @@ The steps to change it for the SofwareWire and isolate the library files from th
 2. Rename the class and object as well, to avoid a conflict
 3. Change a TwoWire pointer to a SoftwareWire pointer, or add that to the class if it does not exist.
 4. Use a SoftwareWire pointer as parameter in the constructor and copy it to the member in the constructor function.
-5. Change all the function calls in the class that use a 'Wire' function, so they use the TwoWire pointer.
+5. Change all the function calls in the class that use a 'Wire' function, so they use the SoftwareWire pointer.
 6. If there are too many I2C buses and too many library objects, then an array of pointers can be used which can be filled in the setup() function.
