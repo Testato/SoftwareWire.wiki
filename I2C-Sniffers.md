@@ -15,7 +15,7 @@ The LHT00SU1 logic analyzer works very well and the analog channel is a bonus. T
 
 The USB logic analyzers can capture a large amount of data and it is easy to look into the data to find the right spot.
 
-## I2C Sniffers with ATmega, ATtiny and Arduino boards
+## I2C Sniffers with ATmega, ATtiny and Arduino (compatible) boards
 
 A Arduino board or a ATmega or ATtiny as a logic analyzer is not a serious tool. It is a gimmick, and it is hard to find the wanted data.
 
@@ -26,6 +26,9 @@ The [i2c-sniffer](https://github.com/teknoid/i2c-sniffer) by Teknoid uses a Ardu
 The [i2c-sniffer-v3.ino](https://forum.arduino.cc/index.php?topic=717974.msg4823738#msg4823738) from Mark Durham does not use interrupts, it reads the input pins at a high rate.
 
 When a Arduino board is a Slave, it is possible to add another Arduino board as a Slave which is invisible on the bus and read also the data. To make it invisible a diode and pullup resistor is used for the SDA and SCL pins. There is a [discussion at avrfreaks.net](https://www.avrfreaks.net/forum/i2c-non-intrusive-slave-monitoring-existing-address) about it.
+
+A ESP32 is faster and can keep up to 400kHz with this I2C Sniffer: https://github.com/WhitehawkTailor/I2C-sniffer  
+Note that the pins of the ESP32 are not 5V tolerant.
 
 ## Emulating or man-in-the-middle
 
