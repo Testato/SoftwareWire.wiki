@@ -29,6 +29,7 @@ The software I2C libraries are generally master-mode only. There are a few I2C s
 |[jm_Wire](https://github.com/jmparatte/jm_Wire) | hardware | yes, `TwoWire` inherits from `Stream` | yes |  no | RX:32, TX:32 | Copies most of the `<Wire.h>` library from AVR and adds time-out and concurrency tweaks. |
 | [SoftIIC](https://github.com/cirthix/SoftIIC) | software | no, `SoftIIC` is top-level | yes | yes | RX:0, TX:0 | Software I2C for master and slave mode. The software slave mode works with some restrictions. |
 | [BitBang_I2C](https://github.com/bitbank2/BitBang_I2C) | software | no, provides C functions not C++ classes | no | no | RX:0, TX:0 | Supports ATmega, ATtiny, and Raspberry PI. Larry Bank has also a Multi-BitBang version. |
+| [Two-Wire Interface](https://github.com/TimMathias/Two-Wire-Interface) | hardware | no | no | no | unlimited | Non-blocking. With timeouts. Supports SMBus. |
 | **ATtiny** | | | | | |
 | SpenceKonde [Wire](https://github.com/SpenceKonde/ATTinyCore/tree/master/avr/libraries/Wire) | hardware | yes, `TwoWire` inherits from `Stream` | no | no | RX:32, TX:32 | Preinstalled Wire library for the [ATTinyCore](https://github.com/SpenceKonde/ATTinyCore) |
 | [TinyWireM](https://github.com/adafruit/TinyWireM) | hardware | no, `USI_TWI` is top-level | no | no | RX:32, TX:32 | For ATtiny microcontrollers. Master mode. |
