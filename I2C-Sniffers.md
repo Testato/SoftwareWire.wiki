@@ -30,6 +30,8 @@ When a Arduino board is a Slave, it is possible to add another Arduino board as 
 A ESP32 is faster and can keep up to 400kHz with this I2C Sniffer: https://github.com/WhitehawkTailor/I2C-sniffer  
 Note that the pins of the ESP32 are not 5V tolerant.
 
+The Raspberry Pi Pico can be a Logic Analzyer and the software sigrok/PulseView can decode the I2C protocol: https://hackaday.com/2022/03/02/need-a-logic-analyzer-use-your-pico/
+
 ## Emulating or man-in-the-middle
 
 On the forums there is sometimes a question to be able to emulate a I2C chip for a existing device, or use the Arduino as man-in-the-middle to be able to change the I2C data between a Master and a Slave.
